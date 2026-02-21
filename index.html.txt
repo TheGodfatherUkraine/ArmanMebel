@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>АРМАН МЕБЛІ — Меблі від виробника</title>
+  <style>
+    body { 
+      margin:0; 
+      font-family: 'Arial', sans-serif; 
+      background:#111; 
+      color:#fff; 
+      line-height: 1.6;
+    }
+    header { 
+      position:fixed; 
+      top:0; 
+      width:100%; 
+      background:rgba(0,0,0,0.7); 
+      padding:15px 0; 
+      z-index:100; 
+      backdrop-filter: blur(10px);
+    }
+    nav { 
+      display:flex; 
+      justify-content:space-between; 
+      align-items:center; 
+      max-width:1400px; 
+      margin:0 auto; 
+      padding:0 20px;
+    }
+    .logo { 
+      font-size:32px; 
+      font-weight:bold; 
+      color:#D4AF37; 
+      letter-spacing: 2px;
+    }
+    nav ul { 
+      list-style:none; 
+      display:flex; 
+      gap:40px; 
+      margin:0;
+    }
+    nav a { 
+      color:#fff; 
+      text-decoration:none; 
+      font-size:18px; 
+      transition: color 0.3s;
+    }
+    nav a:hover { 
+      color:#D4AF37;
+    }
+    .hero { 
+      height:100vh; 
+      background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.7)), url('https://via.placeholder.com/1920x1080/111111/ffffff?text=Вставте+фото+дивану+тут') center/cover no-repeat; 
+      display:flex; 
+      align-items:center; 
+      justify-content:center; 
+      text-align:center;
+    }
+    .hero-content { 
+      max-width:900px; 
+      padding:0 20px;
+    }
+    h1 { 
+      font-size:80px; 
+      margin:0 0 20px; 
+      color:#D4AF37; 
+      font-weight:700;
+      letter-spacing: 3px;
+    }
+    h2 { 
+      font-size:36px; 
+      margin:0 0 40px; 
+      font-weight:400;
+    }
+    .btn { 
+      background:#D4AF37; 
+      color:#000; 
+      padding:16px 50px; 
+      text-decoration:none; 
+      font-weight:bold; 
+      border-radius:50px; 
+      margin:10px; 
+      font-size:18px; 
+      transition: all 0.3s;
+      display: inline-block;
+    }
+    .btn:hover { 
+      background:#fff; 
+      transform: translateY(-3px);
+      box-shadow: 0 10px 30px rgba(212,175,55,0.3);
+    }
+    .btn-outline { 
+      background:transparent; 
+      border:2px solid #D4AF37; 
+      color:#D4AF37;
+    }
+    .btn-outline:hover { 
+      background:#D4AF37; 
+      color:#000;
+    }
+    section { 
+      padding:120px 10%; 
+      max-width:1400px; 
+      margin:auto;
+    }
+    h3 { 
+      color:#D4AF37; 
+      font-size:28px;
+    }
+    .advantages { 
+      display:grid; 
+      grid-template-columns:repeat(auto-fit, minmax(280px,1fr)); 
+      gap:50px; 
+      text-align:center;
+    }
+    .advantage-item { 
+      padding:30px; 
+      background:rgba(255,255,255,0.05); 
+      border-radius:12px; 
+      backdrop-filter: blur(10px);
+      border:1px solid rgba(212,175,55,0.2);
+    }
+    .gallery { 
+      display:grid; 
+      grid-template-columns:repeat(auto-fit, minmax(400px,1fr)); 
+      gap:30px;
+    }
+    .gallery img { 
+      width:100%; 
+      height:auto; 
+      border-radius:12px; 
+      transition: transform 0.4s;
+    }
+    .gallery img:hover { 
+      transform: scale(1.04);
+    }
+    #kontakty { 
+      text-align:center;
+    }
+    footer { 
+      background:#000; 
+      padding:60px 10%; 
+      text-align:center; 
+      font-size:16px;
+    }
+    @media (max-width: 768px) {
+      h1 { font-size:50px; }
+      h2 { font-size:28px; }
+      nav ul { gap:20px; font-size:16px; }
+      .btn { padding:14px 40px; font-size:16px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="logo">АРМАН МЕБЛІ</div>
+    <ul>
+      <li><a href="#kolekciya">Колекція</a></li>
+      <li><a href="#perevagi">Переваги</a></li>
+      <li><a href="#kontakty">Контакти</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="hero">
+  <div class="hero-content">
+    <h1>АРМАН МЕБЛІ</h1>
+    <h2>Меблі від виробника — стиль, комфорт і якість у кожному домі</h2>
+    <a href="https://t.me/armanmebel" class="btn">Замовити зараз</a>
+    <a href="#kolekciya" class="btn btn-outline">Переглянути колекцію</a>
+  </div>
+</div>
+
+<section id="kolekciya">
+  <h2 style="text-align:center; color:#D4AF37; margin-bottom:60px;">Наша колекція</h2>
+  <div class="gallery">
+    <!-- Замініть на свої реальні фото (завантажте їх у ту ж папку або на хостинг) -->
+    <img src="https://via.placeholder.com/600x400/1a1a1a/D4AF37?text=Диван+з+кріслами" alt="Диван + крісла">
+    <img src="https://via.placeholder.com/600x400/1a1a1a/D4AF37?text=Гостина" alt="Гостина">
+    <img src="https://via.placeholder.com/600x400/1a1a1a/D4AF37?text=Столова+група" alt="Столова">
+  </div>
+</section>
+
+<section id="perevagi" class="advantages">
+  <div class="advantage-item">
+    <h3>Власне виробництво</h3>
+    <p>Контроль якості на кожному етапі</p>
+  </div>
+  <div class="advantage-item">
+    <h3>Індивідуальні замовлення</h3>
+    <p>Виготовимо за вашими розмірами та побажаннями</p>
+  </div>
+  <div class="advantage-item">
+    <h3>Доставка по всій Україні</h3>
+    <p>Швидко, надійно, зручно</p>
+  </div>
+  <div class="advantage-item">
+    <h3>Широкий асортимент</h3>
+    <p>Від сучасних до класичних рішень</p>
+  </div>
+</section>
+
+<section id="kontakty">
+  <h2 style="color:#D4AF37; margin-bottom:40px;">Зв'яжіться з нами</h2>
+  <p style="font-size:26px; margin:20px 0;">
+    <strong>+380 99 643 04 09</strong>
+  </p>
+  <p style="font-size:20px; margin:15px 0;">
+    Telegram: <a href="https://t.me/armanmebel" style="color:#D4AF37; text-decoration:none;">t.me/armanmebel</a>
+  </p>
+  <p style="font-size:20px; margin:15px 0;">
+    Instagram: <a href="https://instagram.com/armanmebel" style="color:#D4AF37; text-decoration:none;">@armanmebel</a>
+  </p>
+  <p style="font-size:20px; margin:15px 0;">
+    Адреса: вул. Сєдова, 36
+  </p>
+  <a href="https://t.me/armanmebel" class="btn" style="margin-top:40px;">Написати в Telegram</a>
+</section>
+
+<footer>
+  <p>АРМАН МЕБЛІ © 2026 • Меблі, що створюють гармонію</p>
+</footer>
+
+</body>
+</html>
